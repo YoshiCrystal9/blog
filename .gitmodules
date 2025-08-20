@@ -1,0 +1,4 @@
+[submodule "yoshicrystal9blog/public"]
+	path = yoshicrystal9blog/public
+	url = https://github.com/YoshiCrystal9/yoshicrystal9.github.io.git
+	branch = main
